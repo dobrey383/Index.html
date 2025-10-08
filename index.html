@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development: тестовое задание</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <article class="home"> Home</article>
+    <h1 class="say-hello">Привет, я Никита</h1>
+    <p class="Me1">Начинающий веб-разработчик.</p>
+    <p class="Me">Я создаю этот сайт, чтобы показать свои навыки и опыт. 
+        Я занимаюсь frontend разработкой не так много, но безумно заинтересован 
+        в продолжении обучения в данном направлении.</span></p>
+    <div class="photo">
+        <img src="img/Me.jpg" alt="Моя фотография">
+    </div>
+    <div class="social-buttons">
+        <a href="https://vk.com/dobreyzzz" class="social-btn vk-btn" title="VK">
+            <img src="svg/vk.svg" alt="VK" width="24" height="24">
+        </a>
+        <a href="https://github.com/dobrey383" class="social-btn github-btn" title="GitHub">
+            <img src="svg/github.svg" alt="GitHub" width="24" height="24">
+        </a>
+        <a href="#" class="social-btn telegram-btn" title="Telegram">
+            <img src="svg/telegram.svg" alt="Telegram" width="24" height="24">
+        </a>
+    </div>
+    
+    <div class="visual-elements">
+        <div class="animated-divider">
+            <div class="divider-line"></div>
+            <div class="divider-text">
+                <span class="typing-text">Frontend Developer</span>
+            </div>
+            <div class="divider-line"></div>
+        </div>
+        
+        <div class="floating-particles">
+            <div class="particle" style="--delay: 0s; --duration: 8s;">&lt;/&gt;</div>
+            <div class="particle" style="--delay: 1s; --duration: 10s;">{ }</div>
+            <div class="particle" style="--delay: 2s; --duration: 12s;">CSS</div>
+            <div class="particle" style="--delay: 3s; --duration: 9s;">JS</div>
+            <div class="particle" style="--delay: 4s; --duration: 11s;">HTML</div>
+            <div class="particle" style="--delay: 5s; --duration: 7s;">&lt;div&gt;</div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <div class="arrow-line"></div>
+                <div class="arrow-head"></div>
+            </div>
+            <span class="scroll-text" onclick="scrollToDescription()">Узнать больше</span>
+        </div>
+    </div>
+    
+    <div class="description-container" id="description-container">
+        <div class="description-content">
+            <h2 class="description-title">Обо мне</h2>
+            
+            <div class="description-section">
+                <h3 class="section-title">Краткая биография</h3>
+                <p class="section-text">
+                    Привет! Меня зовут Никита, но в интернете я известен как Dobrey. 
+                    Я начинающий веб-разработчик с большим энтузиазмом к изучению новых технологий. 
+                    Хотя мой путь в разработке только начинается, я уже создал несколько проектов 
+                    и продолжаю активно развиваться в этом направлении. Я проживаю в небольшом городке под названием
+                    Копейск, и обучаюсь в <a href="https://2gis.ru/chelyabinsk/firm/70000001071765203" class="KPI">КПИОТ</a>
+                    на 2 курсе обучения по профессии программист.
+                </p>
+            </div>
+            
+            <div class="description-section">
+                <h3 class="section-title">Интересы</h3>
+                <p class="section-text">
+                    Меня интересует создание красивых и функциональных веб-приложений. 
+                    Особенно привлекает frontend-разработка, где можно совмещать технические навыки 
+                    с творческим подходом. Также изучаю современные фреймворки и библиотеки, 
+                    чтобы создавать более сложные и интерактивные проекты. Интересуюсь так же дизайнерством, 
+                    созданием новых идей для реализации, инвестицииями, а так же лидерством в составе моей команд
+                </p>
+            </div>
+            
+            <div class="description-section">
+                <h3 class="section-title">Хобби</h3>
+                <p class="section-text">
+                    Помимо программирования, я занимаюсь баскетболом, турниками и подрабатываю монтажером.
+                    Меня постоянно привлекает изучать что-то новое, и я легко запоминаю многие вещи которые мне подаются
+                    в качестве информации. Раньше я занимался 8 лет дзюдо, но из-за проблем со здоровьем, мне пришлось оставить
+                    это занятие.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="list">
+        <div class="list-header">
+          <img src="svg/arrow.svg" alt="arrow" class="arrow">
+          <span class="list-title">Мои навыки</span>
+        </div>
+        <div class="list-content">
+          <div class="skill-item">HTML & CSS</div>
+          <div class="skill-item">JavaScript</div>
+          <div class="skill-item">React</div>
+          <div class="skill-item">Git</div>
+        </div>
+      </div>
+      <div class="footer">
+        <p class="end">Все данные защищены. Сделано с любовью <3 </p>
+      </div>
+    
+    <script src="scripts/script.js"></script>
+</body>
+</html>
